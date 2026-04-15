@@ -49,7 +49,7 @@
                     <li>User Flow</li>
                 </ul>
             </article>
-
+            <br>
             <article>
                 <h4>Frontend</h4>
                 <ul>
@@ -58,7 +58,7 @@
                     <li>Responsive</li>
                 </ul>
             </article>
-
+            <br>
             <article>
                 <h4>Tools</h4>
                 <ul>
@@ -75,32 +75,67 @@
         <h3>Proyek</h3>
         <div class="project-countainer">
             <article>
-                <h4>AyumaCare</h4>
-                <p>Aplikasi kesehatan ibu dan anak</p>
+                <h4>BeFit</h4>
+                <p>Aplikasi olahraga berbasis tantangan</p>
             </article>
-
+            <br>
             <article>
-                <h4>Web UNSU</h4>
-                <p>Landing page mahasiswa baru</p>
+                <h4>Web SpoorGo</h4>
+                <p>Aplikasi pemesanan kereta api</p>
             </article>
-
+            <br>
             <article>
-                <h4>Binova</h4>
-                <p>Aplikasi pengelolaan sampah</p>
+                <h4>NeoBidan</h4>
+                <p>Aplikasi cek kesehatan khusus untuk ibu hamil</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Proyek 2 -->
+    <section style="max-width:1000px; margin:auto; padding:20px;">
+        <h3>Proyek</h3>
+        <div class="project-countainer">
+            <article>
+                <h4>????</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maxime, doloribus magni! Repudiandae, ducimus unde. Saepe quos voluptatum quis corporis tempora labore obcaecati tenetur quibusdam voluptatem modi accusantium, officiis aspernatur molestias?</p>
+            </article>
+            <br>
+            <article>
+                <h4>????</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae fugiat quos doloribus iure consequatur quaerat distinctio aspernatur aliquam ipsum, quibusdam nihil dicta atque fuga laborum molestias inventore esse nam modi.</p>
+            </article>
+            <br>
+            <article>
+                <h4>????</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus, nobis beatae nemo ad itaque maxime, culpa dolorem ab cupiditate mollitia, distinctio tempora et? Accusamus voluptates nobis minima pariatur delectus expedita.</p>
             </article>
         </div>
     </section>
 
     <!-- Kontak -->
-    <section style="max-width:1000px; margin:auto; padding:20px;">
-        <h3>Kontak</h3>
-        <form>
-            <input type="text" placeholder="Nama">
-            <input type="email" placeholder="Email">
-            <textarea placeholder="Pesan"></textarea>
+    <section id="form" style="max-width:1000px; margin:auto; padding:20px;">
+        <h3>Form Pendaftaran</h3>
+
+        <form id="formPendaftaran">
+            <input type="text" placeholder="Nama" id="nama" required>
+            <input type="email" placeholder="Email" id="email" required>
+            <input type="text" placeholder="No. HP" id="nohp" required>
+            <label>Kategori:</label>
+
+        <select id="kategori" required>
+            <option value="">-- Pilih --</option>
+            <option>User</option>
+            <option>Admin</option>
+        </select>
+
+            <textarea id="pesan" rows="4"  placeholder="Pesan"></textarea>
+
             <button type="submit">Kirim</button>
         </form>
+
+        <div id="hasilPendaftaran"></div>
     </section>
 
+<script src="script.js"></script>
 </body>
 </html>
